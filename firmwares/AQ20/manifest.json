@@ -44,6 +44,17 @@
       "release_notes": null,
       "upload_date": "2026-11-27T02:56:58.022180",
       "uploaded_by": "admin"
+    },
+    {
+      "hardware_version": "V1A2",
+      "linux_version": "L4",
+      "variant": "WW_24",
+      "firmware_release": "2.2.12",
+      "file_name": "AQ20_L4_V1A2_WW_24_2.2.12.zip",
+      "ota_url": "https://raw.githubusercontent.com/Abhimanuecavli/ota-firmware-storage/main/firmwares/AQ20/L4/V1A2/WW_24/AQ20_L4_V1A2_WW_24_2.2.12.zip",
+      "release_notes": null,
+      "upload_date": "2026-11-27T03:44:13.532345",
+      "uploaded_by": "admin"
     }
   ]
 }
