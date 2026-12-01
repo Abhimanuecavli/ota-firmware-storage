@@ -395,6 +395,18 @@
       "ota_url": "https://raw.githubusercontent.com/Abhimanuecavli/ota-firmware-storage/main/dfota/packages/AQ20/L3/1a2/WW/dfota_AQ20_L3_1a2_WW_from_1.2.10_to_1.2.12.tar.gz",
       "upload_date": "2026-11-27T05:42:12.245243",
       "uploaded_by": "admin"
+    },
+    {
+      "module_name": "CQ10",
+      "hardware_version": "v1a2",
+      "linux_version": "L6",
+      "variant": "WW_24",
+      "current_version": "3.2.11",
+      "target_version": "3.2.12",
+      "file_name": "dfota_CQ10_L6_v1a2_WW_24_from_3.2.11_to_3.2.12.tar.gz",
+      "ota_url": "https://raw.githubusercontent.com/Abhimanuecavli/ota-firmware-storage/main/dfota/packages/CQ10/L6/v1a2/WW_24/dfota_CQ10_L6_v1a2_WW_24_from_3.2.11_to_3.2.12.tar.gz",
+      "upload_date": "2026-12-01T10:12:25.974962",
+      "uploaded_by": "admin"
     }
   ]
 }
