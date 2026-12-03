@@ -1,6 +1,18 @@
 {
   "firmwares": [
     {
+      "module_name": "AQ20",
+      "hardware_version": "3.3",
+      "linux_version": "L3",
+      "variant": "V1A3",
+      "file_name": "AQ20_L3_3.3_V1A3_1.2.12_ab.zip",
+      "ota_url": "https://raw.githubusercontent.com/Abhimanuecavli/ota-firmware-storage/main/firmwares/AQ20/L3/3.3/V1A3/AQ20_L3_3.3_V1A3_1.2.12_ab.zip",
+      "upload_date": "2026-12-03T10:17:59.522Z",
+      "uploaded_by": "melvi",
+      "firmware_release": "1.2.12_ab",
+      "release_notes": ""
+    },
+    {
       "module_name": "C10QM",
       "hardware_version": "3.3",
       "linux_version": "L6",
