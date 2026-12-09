@@ -2,6 +2,17 @@
   "module_name": "CQ10",
   "firmwares": [
     {
+      "hardware_version": "3.3",
+      "linux_version": "L4",
+      "variant": "WW_4K",
+      "file_name": "CQ10_L4_3.3_WW_4K_2.2.12.zip",
+      "ota_url": "https://raw.githubusercontent.com/Abhimanuecavli/ota-firmware-storage/main/firmwares/CQ10/L4/3.3/WW_4K/CQ10_L4_3.3_WW_4K_2.2.12.zip",
+      "upload_date": "2026-12-09T06:46:04.006Z",
+      "uploaded_by": "Melvin-Test",
+      "firmware_release": "2.2.12",
+      "release_notes": ""
+    },
+    {
       "hardware_version": "1.1",
       "linux_version": "L6",
       "variant": "WW_24GNN",
