@@ -5,6 +5,17 @@
       "hardware_version": "3.3",
       "linux_version": "L6",
       "variant": "WW_24_4K",
+      "file_name": "CQ20_L6_3.3_WW_24_4K_3.2.12_WRONG.zip",
+      "ota_url": "https://raw.githubusercontent.com/Abhimanuecavli/ota-firmware-storage/main/firmwares/CQ20/L6/3.3/WW_24_4K/CQ20_L6_3.3_WW_24_4K_3.2.12_WRONG.zip",
+      "upload_date": "2026-12-09T11:07:16.717Z",
+      "uploaded_by": "abhimanue1",
+      "firmware_release": "3.2.12_WRONG",
+      "release_notes": ""
+    },
+    {
+      "hardware_version": "3.3",
+      "linux_version": "L6",
+      "variant": "WW_24_4K",
       "file_name": "CQ20_L6_3.3_WW_24_4K_3.2.12_OR.zip",
       "ota_url": "https://raw.githubusercontent.com/Abhimanuecavli/ota-firmware-storage/main/firmwares/CQ20/L6/3.3/WW_24_4K/CQ20_L6_3.3_WW_24_4K_3.2.12_OR.zip",
       "upload_date": "2026-12-09T11:03:25.263Z",
