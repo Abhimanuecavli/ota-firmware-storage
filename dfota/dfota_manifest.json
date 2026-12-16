@@ -2,30 +2,6 @@
   "dfotas": [
     {
       "module_name": "C10QM",
-      "linux_version": "L4",
-      "hardware_version": "3.3",
-      "variant": "EAJ_24",
-      "file_name": "dfota_C10QM_L4_3.3_EAJ_24_from_2.2.110_to_2.2.8.tar.gz",
-      "ota_url": "https://raw.githubusercontent.com/Abhimanuecavli/ota-firmware-storage/main/dfota/packages/C10QM/L4/3.3/EAJ_24/dfota_C10QM_L4_3.3_EAJ_24_from_2.2.110_to_2.2.8.tar.gz",
-      "upload_date": "2026-12-16T11:20:39.795Z",
-      "uploaded_by": "aparna",
-      "current_version": "2.2.110",
-      "target_version": "2.2.8"
-    },
-    {
-      "module_name": "C10QM",
-      "linux_version": "L4",
-      "hardware_version": "3.3",
-      "variant": "EAJ_24",
-      "file_name": "dfota_C10QM_L4_3.3_EAJ_24_from_2.2.12_to_2.2.11.tar.gz",
-      "ota_url": "https://raw.githubusercontent.com/Abhimanuecavli/ota-firmware-storage/main/dfota/packages/C10QM/L4/3.3/EAJ_24/dfota_C10QM_L4_3.3_EAJ_24_from_2.2.12_to_2.2.11.tar.gz",
-      "upload_date": "2026-12-15T07:16:36.720Z",
-      "uploaded_by": "melvi",
-      "current_version": "2.2.12",
-      "target_version": "2.2.11"
-    },
-    {
-      "module_name": "C10QM",
       "hardware_version": "2.1",
       "linux_version": "L4",
       "variant": "EAJ_24",
@@ -118,18 +94,6 @@
       "file_name": "dfota_C10QM_L4_3.3_EAJ_24_from_2.2.7_to_2.2.8.tar.gz",
       "ota_url": "https://raw.githubusercontent.com/Abhimanuecavli/ota-firmware-storage/main/dfota/packages/C10QM/L4/3.3/EAJ_24/dfota_C10QM_L4_3.3_EAJ_24_from_2.2.7_to_2.2.8.tar.gz",
       "upload_date": "2026-07-13T07:15:46.242440",
-      "uploaded_by": "admin"
-    },
-    {
-      "module_name": "C10QM",
-      "hardware_version": "3.3",
-      "linux_version": "L4",
-      "variant": "EAJ_24",
-      "current_version": "2.2.9",
-      "target_version": "2.2.8",
-      "file_name": "dfota_C10QM_L4_3.3_EAJ_24_from_2.2.9_to_2.2.8.tar.gz",
-      "ota_url": "https://raw.githubusercontent.com/Abhimanuecavli/ota-firmware-storage/main/dfota/packages/C10QM/L4/3.3/EAJ_24/dfota_C10QM_L4_3.3_EAJ_24_from_2.2.9_to_2.2.8.tar.gz",
-      "upload_date": "2026-07-17T05:10:56.495874",
       "uploaded_by": "admin"
     },
     {
@@ -231,6 +195,18 @@
     {
       "module_name": "C10QM",
       "hardware_version": "3.3",
+      "linux_version": "L4",
+      "variant": "EAJ_24",
+      "current_version": "2.2.9",
+      "target_version": "2.2.8",
+      "file_name": "dfota_C10QM_L4_3.3_EAJ_24_from_2.2.9_to_2.2.8.tar.gz",
+      "ota_url": "https://raw.githubusercontent.com/Abhimanuecavli/ota-firmware-storage/main/dfota/packages/C10QM/L4/3.3/EAJ_24/dfota_C10QM_L4_3.3_EAJ_24_from_2.2.9_to_2.2.8.tar.gz",
+      "upload_date": "2026-07-17T05:10:56.495874",
+      "uploaded_by": "admin"
+    },
+    {
+      "module_name": "C10QM",
+      "hardware_version": "3.3",
       "linux_version": "L6",
       "variant": "EAJ_24",
       "current_version": "3.2.8",
@@ -263,18 +239,6 @@
       "ota_url": "https://raw.githubusercontent.com/Abhimanuecavli/ota-firmware-storage/main/dfota/packages/C10QM/L6/3.3/EAJ_24_CUST/dfota_C10QM_L6_3.3_EAJ_24_CUST_from_2.2.9_to_3.2.7.tar.gz",
       "upload_date": "2026-07-23T09:42:01.493718",
       "uploaded_by": "admin"
-    },
-    {
-      "module_name": "C10QM",
-      "hardware_version": "3.3",
-      "linux_version": "L6",
-      "variant": "EAJ_24_4K",
-      "current_version": "3.2.11",
-      "target_version": "3.2.12",
-      "file_name": "dfota_C10QM_L6_3.3_EAJ_24_4K_from_3.2.11_to_3.2.12.tar.gz",
-      "ota_url": "https://raw.githubusercontent.com/Abhimanuecavli/ota-firmware-storage/main/dfota/packages/C10QM/L6/3.3/EAJ_24_4K/dfota_C10QM_L6_3.3_EAJ_24_4K_from_3.2.11_to_3.2.12.tar.gz",
-      "upload_date": "2026-12-03T09:03:36.583000",
-      "uploaded_by": "Cavli-Tester"
     },
     {
       "module_name": "AQ20",
@@ -347,6 +311,18 @@
       "ota_url": "https://raw.githubusercontent.com/Abhimanuecavli/ota-firmware-storage/main/dfota/packages/C10QM/L4/3.3/EAJ_24/dfota_C10QM_L4_3.3_EAJ_24_from_2.2.8_to_2.2.12.tar.gz",
       "upload_date": "2026-10-15T05:24:04.962749",
       "uploaded_by": "admin"
+    },
+    {
+      "module_name": "C10QM",
+      "hardware_version": "3.3",
+      "linux_version": "L6",
+      "variant": "EAJ_24_4K",
+      "current_version": "3.2.11",
+      "target_version": "3.2.12",
+      "file_name": "dfota_C10QM_L6_3.3_EAJ_24_4K_from_3.2.11_to_3.2.12.tar.gz",
+      "ota_url": "https://raw.githubusercontent.com/Abhimanuecavli/ota-firmware-storage/main/dfota/packages/C10QM/L6/3.3/EAJ_24_4K/dfota_C10QM_L6_3.3_EAJ_24_4K_from_3.2.11_to_3.2.12.tar.gz",
+      "upload_date": "2026-12-03T09:03:36.583000",
+      "uploaded_by": "Cavli-Tester"
     },
     {
       "module_name": "CQ20",
@@ -478,6 +454,18 @@
       "file_name": "dfota_C10QM_L4_3.3_EAJ_24_from_2.2.12_ISS_to_2.2.11.tar.gz",
       "ota_url": "https://raw.githubusercontent.com/Abhimanuecavli/ota-firmware-storage/main/dfota/packages/C10QM/L4/3.3/EAJ_24/dfota_C10QM_L4_3.3_EAJ_24_from_2.2.12_ISS_to_2.2.11.tar.gz",
       "upload_date": "2026-12-14T06:34:31.165479",
+      "uploaded_by": "admin"
+    },
+    {
+      "module_name": "C10QM",
+      "hardware_version": "3.3",
+      "linux_version": "L4",
+      "variant": "EAJ_24",
+      "current_version": "2.2.110",
+      "target_version": "2.2.8",
+      "file_name": "dfota_C10QM_L4_3.3_EAJ_24_from_2.2.110_to_2.2.8.tar.gz",
+      "ota_url": "https://raw.githubusercontent.com/Abhimanuecavli/ota-firmware-storage/main/dfota/packages/C10QM/L4/3.3/EAJ_24/dfota_C10QM_L4_3.3_EAJ_24_from_2.2.110_to_2.2.8.tar.gz",
+      "upload_date": "2026-12-16T11:25:41.531817",
       "uploaded_by": "admin"
     }
   ]
