@@ -2,6 +2,18 @@
   "dfotas": [
     {
       "module_name": "C10QM",
+      "hardware_version": "3.3",
+      "linux_version": "L4",
+      "variant": "EAJ_24",
+      "file_name": "dfota_C10QM_L4_3.3_EAJ_24_from_2.2.11o_to_2.2.12.tar.gz",
+      "ota_url": "https://raw.githubusercontent.com/Abhimanuecavli/ota-firmware-storage/main/dfota/packages/C10QM/L4/3.3/EAJ_24/dfota_C10QM_L4_3.3_EAJ_24_from_2.2.11o_to_2.2.12.tar.gz",
+      "upload_date": "2026-12-16T12:39:21.922Z",
+      "uploaded_by": "abhimanue1",
+      "current_version": "2.2.11o",
+      "target_version": "2.2.12"
+    },
+    {
+      "module_name": "C10QM",
       "hardware_version": "2.1",
       "linux_version": "L4",
       "variant": "EAJ_24",
