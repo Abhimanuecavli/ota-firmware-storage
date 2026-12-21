@@ -2,6 +2,18 @@
   "firmwares": [
     {
       "module_name": "CQM220",
+      "hardware_version": "3.3",
+      "linux_version": "L5",
+      "variant": "V1A2_4K",
+      "file_name": "CQM220_L5_3.3_V1A2_4K_1.4.0.zip",
+      "ota_url": "https://raw.githubusercontent.com/Abhimanuecavli/ota-firmware-storage/main/firmwares/CQM220/L5/3.3/V1A2_4K/CQM220_L5_3.3_V1A2_4K_1.4.0.zip",
+      "upload_date": "2026-12-21T12:06:06.279Z",
+      "uploaded_by": "melvi",
+      "firmware_release": "1.4.0",
+      "release_notes": ""
+    },
+    {
+      "module_name": "CQM220",
       "hardware_version": "v2a1",
       "linux_version": "L5",
       "variant": "V2A1_4K",
