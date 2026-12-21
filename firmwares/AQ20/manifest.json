@@ -2,17 +2,6 @@
   "module_name": "AQ20",
   "firmwares": [
     {
-      "hardware_version": "3.3",
-      "linux_version": "L3",
-      "variant": "V1A3",
-      "file_name": "AQ20_L3_3.3_V1A3_1.2.12_ab.zip",
-      "ota_url": "https://raw.githubusercontent.com/Abhimanuecavli/ota-firmware-storage/main/firmwares/AQ20/L3/3.3/V1A3/AQ20_L3_3.3_V1A3_1.2.12_ab.zip",
-      "upload_date": "2026-12-03T10:17:59.522Z",
-      "uploaded_by": "melvi",
-      "firmware_release": "1.2.12_ab",
-      "release_notes": ""
-    },
-    {
       "hardware_version": "v1",
       "linux_version": "L3",
       "variant": "WW_v1a2_512",
@@ -22,6 +11,17 @@
       "release_notes": null,
       "upload_date": "2026-07-15T08:34:37.068777",
       "uploaded_by": "admin"
+    },
+    {
+      "hardware_version": "3.3",
+      "linux_version": "L3",
+      "variant": "V1A3",
+      "firmware_release": "1.2.12_ab",
+      "file_name": "AQ20_L3_3.3_V1A3_1.2.12_ab.zip",
+      "ota_url": "https://raw.githubusercontent.com/Abhimanuecavli/ota-firmware-storage/main/firmwares/AQ20/L3/3.3/V1A3/AQ20_L3_3.3_V1A3_1.2.12_ab.zip",
+      "release_notes": "",
+      "upload_date": "2026-12-03T10:17:59.522000",
+      "uploaded_by": "melvi"
     },
     {
       "hardware_version": "1A2",
@@ -65,6 +65,17 @@
       "ota_url": "https://raw.githubusercontent.com/Abhimanuecavli/ota-firmware-storage/main/firmwares/AQ20/L4/V1A2/WW_24/AQ20_L4_V1A2_WW_24_2.2.12.zip",
       "release_notes": null,
       "upload_date": "2026-11-27T03:44:13.532345",
+      "uploaded_by": "admin"
+    },
+    {
+      "hardware_version": "1a3",
+      "linux_version": "L3",
+      "variant": "WW_24",
+      "firmware_release": "1.2.12_S",
+      "file_name": "AQ20_L3_1a3_WW_24_1.2.12_S.zip",
+      "ota_url": "https://raw.githubusercontent.com/Abhimanuecavli/ota-firmware-storage/main/firmwares/AQ20/L3/1a3/WW_24/AQ20_L3_1a3_WW_24_1.2.12_S.zip",
+      "release_notes": null,
+      "upload_date": "2026-12-21T09:40:49.873802",
       "uploaded_by": "admin"
     }
   ]
